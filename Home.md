@@ -14,3 +14,5 @@ The following Github issues were created and are now [tracked by this github iss
 * [#1407 Performance warning: Detect over-synchronization](https://github.com/KhronosGroup/Vulkan-LoaderAndValidationLayers/issues/1407)
 
 * [#727 Performance warning: when instanceCount = 0 (or drawCount = 0)](https://github.com/KhronosGroup/Vulkan-LoaderAndValidationLayers/issues/727)
+
+Perf warning when setting redundant state
